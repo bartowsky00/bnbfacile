@@ -1,0 +1,54 @@
+---
+---
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-copy">
+            &copy; {new Date().getFullYear()} BnbFacile. Tutti i diritti riservati.
+        </div>
+        <div class="footer-links">
+            <a href="/privacy-policy">Privacy Policy</a>
+            <a href="/termini-e-condizioni">Termini e Condizioni</a>
+            <a href="/cookie-policy">Cookie Policy</a>
+        </div>
+    </div>
+</footer>
+
+<style>
+    .footer {
+        background: var(--secondary);
+        padding: 40px 24px;
+        border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .footer-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .footer-copy {
+        font-size: 14px;
+        color: var(--text-muted);
+    }
+
+    .footer-links {
+        display: flex;
+        gap: 24px;
+    }
+
+    .footer-links a {
+        color: var(--text-muted);
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+        color: var(--text);
+    }
+</style>

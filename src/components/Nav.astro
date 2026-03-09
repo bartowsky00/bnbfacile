@@ -1,0 +1,161 @@
+---
+---
+
+<nav class="nav" id="nav">
+    <div class="nav-inner">
+        <a href="#" class="logo">Bnb<span>Facile</span></a>
+        <ul class="nav-links">
+            <li><a href="#problema">Perché un sito</a></li>
+            <li><a href="#funzionalita">Funzionalità</a></li>
+            <li><a href="#esempi">Esempi</a></li>
+            <li><a href="#pricing">Prezzi</a></li>
+            <li><a href="#chi-siamo">Chi Siamo</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contatti" class="nav-cta">Richiedi Demo Gratuita</a></li>
+        </ul>
+        <button class="mobile-toggle" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+    </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu-close" onclick="toggleMenu()">&times;</button>
+    <a href="#problema" onclick="toggleMenu()">Perché un sito</a>
+    <a href="#funzionalita" onclick="toggleMenu()">Funzionalità</a>
+    <a href="#esempi" onclick="toggleMenu()">Esempi</a>
+    <a href="#pricing" onclick="toggleMenu()">Prezzi</a>
+    <a href="#chi-siamo" onclick="toggleMenu()">Chi Siamo</a>
+    <a href="#faq" onclick="toggleMenu()">FAQ</a>
+    <a href="#contatti" onclick="toggleMenu()" class="btn-primary" style="padding: 14px 32px;">Richiedi Demo Gratuita</a>
+</div>
+
+<style>
+    .nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        padding: 16px 0;
+        transition: all 0.3s ease;
+    }
+
+    .nav.scrolled {
+        background: rgba(26, 26, 46, 0.95);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(226, 185, 78, 0.1);
+        padding: 12px 0;
+    }
+
+    .nav-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logo {
+        font-size: 22px;
+        font-weight: 800;
+        color: var(--text);
+        text-decoration: none;
+        letter-spacing: -0.5px;
+    }
+
+    .logo span {
+        color: var(--accent);
+    }
+
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        list-style: none;
+    }
+
+    .nav-links a {
+        color: var(--text-muted);
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+        color: var(--text);
+    }
+
+    .nav-cta {
+        background: var(--gradient-accent);
+        color: var(--text-dark) !important;
+        padding: 10px 24px;
+        border-radius: 50px;
+        font-weight: 700 !important;
+        font-size: 14px;
+        transition: transform 0.3s, box-shadow 0.3s !important;
+    }
+
+    .nav-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(226, 185, 78, 0.3);
+    }
+
+    .mobile-toggle {
+        display: none;
+        background: none;
+        border: none;
+        color: var(--text);
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    .mobile-menu {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(26, 26, 46, 0.98);
+        backdrop-filter: blur(20px);
+        z-index: 999;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 32px;
+    }
+
+    .mobile-menu.active {
+        display: flex;
+    }
+
+    .mobile-menu a {
+        color: var(--text);
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .mobile-menu-close {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        background: none;
+        border: none;
+        color: var(--text);
+        font-size: 32px;
+        cursor: pointer;
+    }
+
+    @media (max-width: 968px) {
+        .nav-links {
+            display: none;
+        }
+
+        .mobile-toggle {
+            display: block;
+        }
+    }
+</style>

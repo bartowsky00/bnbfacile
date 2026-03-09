@@ -1,0 +1,101 @@
+---
+---
+
+<section class="section steps">
+    <div class="section-inner text-center">
+        <span class="section-label">Come funziona</span>
+        <h2 class="section-title">Il tuo sito pronto in 3 semplici step</h2>
+        <p class="section-subtitle">
+            Un processo semplice e guidato. Tu pensi agli ospiti, al sito ci pensiamo noi.
+        </p>
+        <div class="steps-grid reveal">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <h3>Raccontaci la tua struttura</h3>
+                <p>Compila il form o chiamaci. Ci invii foto, testi e le informazioni sulla tua struttura. Noi pensiamo a tutto il resto.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <h3>Creiamo il tuo sito</h3>
+                <p>Il nostro team progetta e sviluppa il sito su misura per te. Design unico, SEO ottimizzato, calendario integrato e sincronizzato.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <h3>Vai online e ricevi prenotazioni</h3>
+                <p>Il tuo sito va online con dominio personalizzato. Inizia a ricevere prenotazioni dirette senza commissioni fin dal primo giorno.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .steps {
+        background: var(--primary);
+    }
+
+    .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        margin-top: 56px;
+        position: relative;
+    }
+
+    .steps-grid::before {
+        content: '';
+        position: absolute;
+        top: 44px;
+        left: 15%;
+        right: 15%;
+        height: 2px;
+        background: linear-gradient(90deg, rgba(226,185,78,0.3), rgba(226,185,78,0.6), rgba(226,185,78,0.3));
+    }
+
+    .step-card {
+        text-align: center;
+        position: relative;
+        z-index: 1;
+    }
+
+    .step-number {
+        width: 88px;
+        height: 88px;
+        background: var(--gradient-accent);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 32px;
+        font-weight: 900;
+        color: var(--text-dark);
+        margin: 0 auto 24px;
+        box-shadow: 0 8px 32px rgba(226, 185, 78, 0.3);
+    }
+
+    .step-card h3 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .step-card p {
+        font-size: 15px;
+        color: var(--text-muted);
+        line-height: 1.6;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    @media (max-width: 968px) {
+        .steps-grid {
+            grid-template-columns: 1fr;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .steps-grid::before {
+            display: none;
+        }
+    }
+</style>

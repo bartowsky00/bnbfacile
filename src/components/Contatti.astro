@@ -1,0 +1,173 @@
+---
+---
+
+<section class="contatti" id="contatti">
+    <div class="contatti-inner">
+        <span class="section-label">Contattaci</span>
+        <h2 class="section-title">Richiedi la tua demo gratuita</h2>
+        <p class="section-subtitle" style="margin: 0 auto; color: var(--text-muted);">
+            Compila il form e riceverai un'anteprima personalizzata del sito per la tua struttura.
+            Nessun costo, nessun impegno.
+        </p>
+        <form class="contatti-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Il tuo nome" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="email@esempio.com" required>
+            </div>
+            <div class="form-group">
+                <label for="telefono">Telefono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+39 ...">
+            </div>
+            <div class="form-group">
+                <label for="struttura">Tipo di struttura</label>
+                <select id="struttura" name="struttura">
+                    <option value="">Seleziona...</option>
+                    <option value="bnb">B&B</option>
+                    <option value="casa-vacanze">Casa Vacanze</option>
+                    <option value="agriturismo">Agriturismo</option>
+                    <option value="hotel">Hotel / Boutique Hotel</option>
+                    <option value="altro">Altro</option>
+                </select>
+            </div>
+            <div class="form-group full">
+                <label for="messaggio">Messaggio (opzionale)</label>
+                <textarea id="messaggio" name="messaggio" placeholder="Raccontaci della tua struttura..."></textarea>
+            </div>
+            <div class="form-submit">
+                <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+                    Invia Richiesta
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+            </div>
+        </form>
+        <div class="contatti-info">
+            <div class="contatti-info-item">
+                <span>&#128231;</span>
+                <a href="mailto:info@bnbfacile.it">info@bnbfacile.it</a>
+            </div>
+            <div class="contatti-info-item">
+                <span>&#128222;</span>
+                <a href="tel:+393773506145">+39 377 350 6145</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .contatti {
+        background: var(--primary);
+        padding: 80px 24px;
+    }
+
+    .contatti-inner {
+        max-width: 700px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .contatti-form {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .form-group {
+        text-align: left;
+    }
+
+    .form-group.full {
+        grid-column: 1 / -1;
+    }
+
+    .form-group label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-muted);
+        margin-bottom: 6px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        width: 100%;
+        padding: 14px 18px;
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: var(--radius-sm);
+        color: var(--text);
+        font-size: 15px;
+        font-family: inherit;
+        transition: border-color 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+        outline: none;
+        border-color: var(--accent);
+    }
+
+    .form-group textarea {
+        resize: vertical;
+        min-height: 120px;
+    }
+
+    .form-group select option {
+        background: var(--primary);
+        color: var(--text);
+    }
+
+    .form-submit {
+        grid-column: 1 / -1;
+        margin-top: 8px;
+    }
+
+    .contatti-info {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .contatti-info-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--text-muted);
+        font-size: 14px;
+    }
+
+    .contatti-info-item span:first-child {
+        font-size: 20px;
+    }
+
+    .contatti-info-item a {
+        color: var(--text-muted);
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    .contatti-info-item a:hover {
+        color: var(--accent);
+    }
+
+    @media (max-width: 968px) {
+        .contatti-form {
+            grid-template-columns: 1fr;
+        }
+
+        .form-group.full,
+        .form-submit {
+            grid-column: auto;
+        }
+    }
+</style>

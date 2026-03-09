@@ -1,0 +1,58 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+
+<Layout title="Termini e Condizioni - BnbFacile">
+    <Nav />
+    <section style="background: var(--bg-light); color: var(--text-dark); padding: 140px 24px 80px; min-height: 100vh;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <a href="/" style="display:inline-flex; align-items:center; gap:6px; font-size:14px; color:#666; text-decoration:none; margin-bottom:32px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                Torna alla home
+            </a>
+            <h1 style="font-size: clamp(28px, 4vw, 44px); font-weight: 800; line-height: 1.15; margin-bottom: 16px; letter-spacing: -1px; color: #1a1a2e;">Termini e Condizioni</h1>
+            <p style="font-size: 14px; color: #999; margin-bottom: 48px;">Ultimo aggiornamento: 7 marzo 2026</p>
+
+            <div style="font-size: 16px; line-height: 1.8; color: #444;">
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">1. Definizioni</h2>
+                <p><strong>"BnbFacile"</strong> (di seguito anche "noi", "nostro") indica il fornitore dei servizi descritti nel presente documento. <strong>"Cliente"</strong> indica la persona fisica o giuridica che usufruisce dei servizi. <strong>"Servizio"</strong> indica la creazione di siti web, l'integrazione di calendari prenotazione e tutti i servizi correlati offerti da BnbFacile.</p>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">2. Oggetto del Servizio</h2>
+                <p>BnbFacile offre servizi di progettazione e sviluppo di siti web per strutture ricettive (B&B, case vacanze, agriturismi, hotel), con possibilità di integrazione di sistemi di prenotazione online sincronizzati con piattaforme terze (Airbnb, Booking.com, VRBO).</p>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">3. Preventivo e Accettazione</h2>
+                <p>Ogni progetto è preceduto da un preventivo personalizzato inviato al Cliente. Il preventivo ha validità di 30 giorni dalla data di emissione. L'accettazione del preventivo da parte del Cliente costituisce accettazione dei presenti Termini e Condizioni.</p>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">4. Pagamenti</h2>
+                <ul style="padding-left: 24px; margin: 12px 0;">
+                    <li style="margin-bottom: 8px;">Il pagamento avviene secondo le modalità indicate nel preventivo.</li>
+                    <li style="margin-bottom: 8px;">Per progetti di creazione sito web, è richiesto un acconto del 50% all'accettazione del preventivo e il saldo al completamento del progetto.</li>
+                    <li style="margin-bottom: 8px;">I pagamenti possono essere effettuati tramite bonifico bancario, Stripe o PayPal.</li>
+                    <li style="margin-bottom: 8px;">In caso di ritardato pagamento, BnbFacile si riserva il diritto di sospendere il servizio fino al ricevimento del pagamento dovuto.</li>
+                </ul>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">5. Consegna e Tempistiche</h2>
+                <p>Le tempistiche di consegna vengono concordate nel preventivo. Ritardi dovuti a mancato invio di materiali da parte del Cliente (testi, immagini, contenuti) non sono imputabili a BnbFacile. Il Cliente dispone di un periodo di revisione di 14 giorni dalla consegna per richiedere modifiche incluse nel preventivo.</p>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">6. Proprietà Intellettuale</h2>
+                <p>Al completamento del pagamento, il Cliente acquisisce la piena proprietà del sito web realizzato, inclusi design e contenuti creati su misura. I contenuti forniti dal Cliente (testi, immagini, loghi) restano di proprietà del Cliente. BnbFacile si riserva il diritto di includere il progetto nel proprio portfolio, salvo diverso accordo scritto.</p>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">7. Responsabilità</h2>
+                <p>BnbFacile non è responsabile per: malfunzionamenti dovuti a servizi di terze parti (hosting, piattaforme di prenotazione), contenuti inseriti dal Cliente sul proprio sito, perdite di profitto o danni indiretti derivanti dall'uso del servizio, interruzioni di servizio dovute a cause di forza maggiore.</p>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">8. Recesso</h2>
+                <p>Il Cliente può recedere dal contratto in qualsiasi momento prima della consegna del progetto. In caso di recesso, l'acconto versato non sarà rimborsato a copertura dei costi sostenuti. BnbFacile può recedere dal contratto con preavviso scritto di 15 giorni, rimborsando al Cliente eventuali importi per servizi non ancora erogati.</p>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">9. Legge Applicabile e Foro Competente</h2>
+                <p>I presenti Termini e Condizioni sono regolati dalla legge italiana. Per qualsiasi controversia derivante dall'interpretazione o esecuzione dei presenti Termini, sarà competente il Foro del luogo di residenza o domicilio del consumatore, ai sensi del D.Lgs. 206/2005 (Codice del Consumo).</p>
+
+                <h2 style="font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 40px 0 16px;">10. Contatti</h2>
+                <p>Per qualsiasi domanda relativa ai presenti Termini e Condizioni, contattare: <a href="mailto:info@bnbfacile.it" style="color: #e2b94e;">info@bnbfacile.it</a></p>
+            </div>
+        </div>
+    </section>
+    <Footer />
+</Layout>

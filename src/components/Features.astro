@@ -1,0 +1,104 @@
+---
+---
+
+<section class="section features" id="funzionalita">
+    <div class="section-inner">
+        <div class="text-center">
+            <span class="section-label">La soluzione</span>
+            <h2 class="section-title">Tutto quello che serve al tuo B&B.<br>In un unico sito.</h2>
+            <p class="section-subtitle">
+                Un sito web professionale, veloce e ottimizzato, con un sistema di prenotazione
+                integrato che si sincronizza con tutti i tuoi canali.
+            </p>
+        </div>
+        <div class="features-grid reveal">
+            <div class="feature-card">
+                <div class="feature-icon">&#127912;</div>
+                <h3>Design personalizzato e responsive</h3>
+                <p>Un sito dal design unico che valorizza la tua struttura su ogni dispositivo. Nessun template generico: ogni progetto è creato su misura per te.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128197;</div>
+                <h3>Calendario prenotazioni integrato</h3>
+                <p>I tuoi ospiti possono prenotare direttamente dal sito, scegliendo date, camere e servizi. Pagamento sicuro con Stripe e PayPal.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128260;</div>
+                <h3>Sincronizzazione OTA automatica</h3>
+                <p>Il calendario si sincronizza in tempo reale con Airbnb, Booking.com e VRBO. Zero doppie prenotazioni, prenotazioni confermate in automatico.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128270;</div>
+                <h3>SEO e posizionamento Google</h3>
+                <p>Sito ottimizzato per i motori di ricerca con caricamento ultra-rapido. I tuoi ospiti ti troveranno direttamente su Google, senza passare dalle OTA.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128247;</div>
+                <h3>Galleria fotografica professionale</h3>
+                <p>Mostra la tua struttura al meglio con gallerie fotografiche ad alta risoluzione, slider interattivi e tour virtuali integrabili.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128736;</div>
+                <h3>Dashboard di gestione autonoma</h3>
+                <p>Gestisci contenuti, prezzi e disponibilità in piena autonomia dalla tua dashboard personale. Semplice e intuitiva.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .features {
+        background: var(--gradient-dark);
+    }
+
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        margin-top: 56px;
+    }
+
+    .feature-card {
+        background: rgba(255,255,255,0.04);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: var(--radius);
+        padding: 36px 28px;
+        transition: all 0.3s;
+    }
+
+    .feature-card:hover {
+        background: rgba(255,255,255,0.07);
+        border-color: rgba(226, 185, 78, 0.2);
+        transform: translateY(-2px);
+    }
+
+    .feature-icon {
+        width: 48px;
+        height: 48px;
+        background: rgba(226, 185, 78, 0.12);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        margin-bottom: 18px;
+    }
+
+    .feature-card h3 {
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .feature-card p {
+        font-size: 15px;
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+
+    @media (max-width: 968px) {
+        .features-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

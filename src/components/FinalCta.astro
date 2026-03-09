@@ -1,0 +1,71 @@
+---
+---
+
+<section class="final-cta">
+    <div class="section-inner">
+        <span class="section-label">Inizia ora</span>
+        <h2>Smetti di regalare commissioni.<br>Ricevi la tua <span style="color: var(--accent);">demo gratuita</span> oggi.</h2>
+        <p>
+            Nessun costo, nessun impegno. Compila il form e riceverai un'anteprima
+            personalizzata del sito per la tua struttura entro 48 ore.
+        </p>
+        <a href="#contatti" class="btn-primary" style="font-size: 18px; padding: 18px 48px;">
+            Richiedi Demo Gratuita
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <div class="final-cta-guarantee">
+            &#128274; Nessun pagamento richiesto &bull; Demo gratuita &bull; Rispondiamo entro 24h
+        </div>
+    </div>
+</section>
+
+<style>
+    .final-cta {
+        background: var(--gradient-dark);
+        text-align: center;
+        padding: 100px 24px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .final-cta::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(circle, rgba(226, 185, 78, 0.06) 0%, transparent 70%);
+        border-radius: 50%;
+    }
+
+    .final-cta .section-inner {
+        position: relative;
+        z-index: 1;
+    }
+
+    .final-cta h2 {
+        font-size: clamp(32px, 4vw, 48px);
+        font-weight: 900;
+        margin-bottom: 20px;
+        letter-spacing: -1px;
+    }
+
+    .final-cta p {
+        font-size: 18px;
+        color: var(--text-muted);
+        max-width: 600px;
+        margin: 0 auto 40px;
+        line-height: 1.7;
+    }
+
+    .final-cta-guarantee {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--text-muted);
+        font-size: 14px;
+        margin-top: 20px;
+    }
+</style>

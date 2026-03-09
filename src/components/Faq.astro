@@ -1,0 +1,151 @@
+---
+---
+
+<section class="section faq" id="faq">
+    <div class="section-inner text-center">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title" style="color: var(--text-dark);">Domande frequenti</h2>
+        <p class="section-subtitle" style="color: #555;">
+            Le risposte alle domande più comuni sul nostro servizio.
+        </p>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Quanto tempo ci vuole per avere il sito pronto?
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        In media il tuo sito sarà pronto in 7 giorni lavorativi dalla ricezione di tutto il materiale (foto, testi, informazioni sulla struttura). Per progetti più complessi i tempi possono variare, ma ti comunicheremo sempre una data precisa.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Come funziona la sincronizzazione con Airbnb e Booking?
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Il calendario del tuo sito si sincronizza automaticamente con i tuoi annunci su Airbnb, Booking.com e VRBO tramite protocollo iCal. Quando ricevi una prenotazione su qualsiasi piattaforma, il calendario si aggiorna ovunque in tempo reale, eliminando il rischio di doppie prenotazioni.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Posso gestire il sito in autonomia dopo la consegna?
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Assolutamente sì. Avrai accesso a una dashboard semplice e intuitiva da cui potrai modificare testi, foto, prezzi e disponibilità in totale autonomia. Ti forniamo anche un breve tutorial per iniziare subito.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Ci sono costi nascosti o vincoli contrattuali?
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        No, nessun costo nascosto. Paghi il costo una tantum per la creazione del sito e un canone mensile di soli 10 euro per hosting e dominio. Nessun vincolo: puoi disdire quando vuoi.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Posso vedere una demo prima di acquistare?
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Certo! Offriamo una demo gratuita personalizzata per la tua struttura. Compila il form di contatto e riceverai un'anteprima del tuo sito senza alcun costo o impegno.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    Che metodi di pagamento accettano gli ospiti sul sito?
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Integriamo Stripe e PayPal per i pagamenti online. I tuoi ospiti potranno pagare con carta di credito, carta di debito, Apple Pay, Google Pay e bonifico. I fondi arrivano direttamente sul tuo conto, senza intermediari.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .faq {
+        background: var(--bg-light);
+        color: var(--text-dark);
+    }
+
+    .faq-list {
+        max-width: 800px;
+        margin: 56px auto 0;
+        text-align: left;
+    }
+
+    .faq-item {
+        background: var(--bg-white);
+        border-radius: var(--radius-sm);
+        margin-bottom: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        overflow: hidden;
+        border: 1px solid rgba(0,0,0,0.04);
+    }
+
+    .faq-question {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 22px 28px;
+        text-align: left;
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--text-dark);
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: inherit;
+        transition: color 0.3s;
+    }
+
+    .faq-question:hover {
+        color: var(--accent-hover);
+    }
+
+    .faq-toggle {
+        font-size: 22px;
+        color: var(--accent);
+        transition: transform 0.3s;
+        font-weight: 300;
+    }
+
+    .faq-item.active .faq-toggle {
+        transform: rotate(45deg);
+    }
+
+    .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+    }
+
+    .faq-item.active .faq-answer {
+        max-height: 300px;
+    }
+
+    .faq-answer-inner {
+        padding: 0 28px 22px;
+        font-size: 15px;
+        color: #555;
+        line-height: 1.7;
+    }
+</style>

@@ -1,0 +1,92 @@
+---
+---
+
+<section class="section problema" id="problema">
+    <div class="section-inner text-center">
+        <span class="section-label">Il problema</span>
+        <h2 class="section-title" style="color: var(--text-dark);">Stai perdendo soldi ogni giorno<br>senza saperlo</h2>
+        <p class="section-subtitle" style="color: #555;">
+            Le OTA come Airbnb e Booking trattengono fino al 20% di commissioni su ogni prenotazione.
+            Senza un sito web professionale, stai regalando migliaia di euro ogni anno.
+        </p>
+        <div class="problema-grid reveal">
+            <div class="problema-card">
+                <div class="problema-icon">&#128184;</div>
+                <h3>Commissioni troppo alte</h3>
+                <p>Airbnb trattiene fino al 15-20% su ogni prenotazione. Su un fatturato di 50.000 euro, stai regalando fino a 10.000 euro all'anno.</p>
+            </div>
+            <div class="problema-card">
+                <div class="problema-icon">&#128683;</div>
+                <h3>Nessuna visibilità propria</h3>
+                <p>Senza un sito web, non esisti su Google. I tuoi potenziali ospiti non ti trovano se non tramite le piattaforme, dove competi con migliaia di annunci.</p>
+            </div>
+            <div class="problema-card">
+                <div class="problema-icon">&#128561;</div>
+                <h3>Doppie prenotazioni</h3>
+                <p>Gestire manualmente i calendari su più piattaforme porta inevitabilmente a overbooking, cancellazioni e recensioni negative.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .problema {
+        background: var(--bg-light);
+        color: var(--text-dark);
+    }
+
+    .problema-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 56px;
+    }
+
+    .problema-card {
+        background: var(--bg-white);
+        border-radius: var(--radius);
+        padding: 36px 28px;
+        box-shadow: var(--shadow);
+        border: 1px solid rgba(0,0,0,0.04);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .problema-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .problema-icon {
+        width: 56px;
+        height: 56px;
+        background: #fff3e0;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .problema-card h3 {
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: var(--text-dark);
+    }
+
+    .problema-card p {
+        font-size: 15px;
+        color: #666;
+        line-height: 1.6;
+    }
+
+    @media (max-width: 968px) {
+        .problema-grid {
+            grid-template-columns: 1fr;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+</style>
